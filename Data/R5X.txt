@@ -1,0 +1,28 @@
+{
+  "days": 7,
+  "doctors": ["Adam", "Barbora", "Cyril", "David", "Eva", "Filip"],
+  "need_day_weekday": 2,
+  "need_day_weekend": 2,
+  "need_night": 2,
+  "qualifications": {},
+  "required_qual": [],
+  "unavailable": {
+    "Adam": [4],
+    "Barbora": [4],
+    "Cyril": [4],
+    "David": [4]
+  },
+  "day_only": [],
+  "night_only": [],
+  "no_day_after_night": false,
+  "no_consecutive_nights": [],
+  "min_shifts": {},
+  "max_shifts": {},
+  "max_consecutive_days": {},
+  "forbidden_pairs": [],
+  "must_work_with": {},
+  "mode": "UNLIMITED",
+  "limit": 1,
+  "timeout": 30,
+  "workers": 4
+}
