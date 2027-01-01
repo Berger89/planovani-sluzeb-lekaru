@@ -1,1 +1,0 @@
-# planovani-sluzeb-lekaru
